@@ -92,13 +92,16 @@ DOS SEUS SITES FAVORITOS E NAVEGA EM TELA CHEIA — SÓ O CONTEÚDO.
 
 ----
 
+<details>
+<summary>PARA DESENVOLVEDOR</summary>
+
 ## A Estrutura e os projetos PRO.
 
 Esta ativa em https://github.com/davserv/daxviw
 
+</details>
 
-
---------
+----
 
 ### DOAR COM
 

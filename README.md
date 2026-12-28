@@ -14,7 +14,7 @@ DOS SEUS SITES FAVORITOS E NAVEGA EM TELA CHEIA — SÓ O CONTEÚDO.
 
 | Sistema | Versão | Build | Baixar |
 | --- | --- | --- | --- |
-| ANDROID | v1.3.1 | Daxviw.apk | [`Download`](https://github.com/davserv/daxviw/releases/tag/build-v1.3.1) |
+| ANDROID | v1.3.1 | Daxviw.apk | [`Download`](https://github.com/davidsonbpe/daxviw/releases/tag/build-v1.3.1) |
 
 ----
 

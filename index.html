@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR" />
+
+<head>
+  <meta charset="UTF-8" />
+  <title>DAXVIW | VISUALIZADOR DE SITES LEVE E SEM DISTRAÇÕES PARA ANDROID</title>
+  <meta name="description"
+    content="O DAXVIW É UM VISUALIZADOR DE SITES LEVE (~55 KB) PARA ANDROID, CRIADO PARA PÁGINAS QUE FUNCIONAM MELHOR SEM BARRAS DE FERRAMENTAS, MENUS OU ABAS DE NAVEGADOR. VOCÊ COLA O ENDEREÇO, SALVA SEUS ATALHOS E LÊ EM TELA CHEIA." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Daxviw" />
+  <meta name="apple-mobile-web-app-title" content="Daxviw" />
+  <meta name="msapplication-starturl" content="/?Installed=daxviw" />
+  <meta name="theme-color" content="#222" />
+  <meta name="msapplication-navbutton-color" content="#222" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-touch-fullscreen" content="yes" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="artifact-type" content="narrative" />
+  <meta name="design-style" content="showroom" />
+  <meta property="og:image" content="./d-framework/daxviw-icon.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./d-framework/daxviw-icon.png" />
+  <link rel="apple-touch-icon" type="image/png" sizes="512x512" href="./d-framework/daxviw-icon.png" />
+  <link rel="icon" type="image/png" sizes="144x144" href="./d-framework/daxviw-icon-144.png" />
+  <link rel="apple-touch-icon" type="image/png" sizes="144x144" href="./d-framework/daxviw-icon-144.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./d-framework/daxviw-icon-32.png" />
+  <link rel="apple-touch-icon" type="image/png" sizes="32x32" href="./d-framework/daxviw-icon-32.png" />
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="./d-framework/style.css" />
+</head>
+
+<body>
+
+  <!-- Band 1: Hero & Core Value -->
+  <header class="band">
+    <div class="container">
+      <div class="headline-stack hero">
+        <div class="app-emblem" aria-hidden="true">
+
+          <!-- Custom vector representation of the daxviw icon: "D" with globe and orbit -->
+
+          <img src="./d-framework/daxviw-icon.png" width="80" height="80" alt="Ícone do daxviw"
+            style="border-radius: 23px; background-color: var(--primary);margin-bottom: 30px;" />
+
+          <!--<svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="var(--primary)" />
+            <path d="M20 17H32C40.8366 17 48 23.7157 48 32C48 40.2843 40.8366 47 32 47H20V17Z"
+              stroke="var(--on-primary)" stroke-width="4.5" stroke-linejoin="round" />
+            <circle cx="32" cy="32" r="8" stroke="var(--on-primary)" stroke-width="2.5" />
+            <ellipse cx="32" cy="32" rx="8" ry="3.4" stroke="var(--on-primary)" stroke-width="2" />
+            <ellipse cx="32" cy="32" rx="18" ry="6.5" transform="rotate(-24 32 32)" stroke="var(--primary-container)"
+              stroke-width="2.2" />
+            <circle cx="48" cy="24.5" r="2.6" fill="var(--on-primary)" />
+          </svg> -->
+
+        </div>
+
+        <div class="eyebrow">Versão 1.3.1 · Android 5.0 ou superior</div>
+
+        <h1>Só o conteúdo. Nenhuma distração.</h1>
+        <p class="lede">
+          O <strong>daxviw</strong> é um visualizador de sites leve (~55 KB) para Android, criado para páginas que
+          funcionam melhor sem barras de ferramentas, menus ou abas de navegador. Você cola o endereço, salva seus
+          atalhos e lê em tela cheia.
+        </p>
+        <div class="actions-row">
+          <a href="#simulador" class="btn-primary">Testar o simulador interativo</a>
+          <a href="#instalacao" class="btn-secondary link-more">Como instalar o APK</a>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="tile figure reveal">
+          <div class="label">Tamanho do pacote</div>
+          <div class="value">~55 <span class="unit">KB</span></div>
+          <div class="caption">APK enxuto, sem bibliotecas externas nem peso extra</div>
+        </div>
+        <div class="tile figure reveal">
+          <div class="label">Compatibilidade</div>
+          <div class="value">API 21<span class="unit">+</span></div>
+          <div class="caption">Funciona a partir do Android 5.0 até versões recentes</div>
+        </div>
+        <div class="tile figure reveal">
+          <div class="label">Armazenamento local</div>
+          <div class="value">0 <span class="unit">bancos</span></div>
+          <div class="caption">Atalhos salvos em SharedPreferences e ícones em arquivos internos</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Band 2: Interactive Android Simulator -->
+  <section id="simulador" class="band alt">
+    <div class="container">
+      <div class="headline-stack">
+        <div class="eyebrow">Demonstração interativa</div>
+        <h2>Experimente o fluxo antes de instalar</h2>
+        <p class="lede">
+          Adicione um endereço, segure ou toque no menu de um atalho para editar ou fixar na tela inicial do Android e
+          navegue na WebView em tela cheia com puxar para recarregar.
+        </p>
+      </div>
+
+      <div class="simulator-grid">
+        <!-- Interactive Android Device -->
+        <div class="phone-stage">
+          <div class="phone-frame">
+            <div id="phone-screen" class="phone-screen">
+              <div class="phone-status-bar">
+                <span>22:06</span>
+                <div class="phone-status-icons" aria-hidden="true">
+                  <i data-lucide="wifi" width="14" height="14"></i>
+                  <i data-lucide="battery-full" width="16" height="16"></i>
+                </div>
+              </div>
+
+              <div class="phone-body">
+                <!-- Screen A: daxviw Home -->
+                <div id="screen-home" class="dax-home">
+                  <div class="dax-topbar">
+                    <div class="dax-brand">
+                      <svg width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                        <rect width="64" height="64" rx="16" fill="var(--primary)" />
+                        <path d="M20 17H32C40.8366 17 48 23.7157 48 32C48 40.2843 40.8366 47 32 47H20V17Z"
+                          stroke="var(--on-primary)" stroke-width="5" />
+                        <circle cx="32" cy="32" r="7.5" stroke="var(--on-primary)" stroke-width="2.5" />
+                        <ellipse cx="32" cy="32" rx="18" ry="6.5" transform="rotate(-24 32 32)"
+                          stroke="var(--primary-container)" stroke-width="2.2" />
+                      </svg>
+                      <span>daxviw</span>
+                    </div>
+                    <button type="button" class="dax-icon-btn" onclick="openAboutSheet()">Sobre</button>
+                  </div>
+
+                  <form class="dax-url-box" onsubmit="handleAddressSubmit(event)">
+                    <label for="sim-url-input" class="dax-url-label">Endereço do site (digite ou cole)</label>
+                    <div class="dax-url-row">
+                      <input id="sim-url-input" class="dax-input" type="text" value="receitas.example.com"
+                        autocomplete="off">
+                      <button type="submit" class="dax-go-btn">Abrir</button>
+                    </div>
+                    <div class="dax-save-toggle">
+                      <span>Sem barra nem abas ao abrir</span>
+                      <button type="button" class="dax-mini-pill" onclick="saveCurrentUrlAsShortcut()">+ Salvar
+                        atalho</button>
+                    </div>
+                  </form>
+
+                  <div class="dax-section-head">
+                    <span>Atalhos salvos</span>
+                    <span id="shortcut-count-label">3 salvos</span>
+                  </div>
+
+                  <div id="shortcut-list" class="dax-shortcut-list"></div>
+                </div>
+
+                <!-- Screen B: Distraction-Free Fullscreen WebView -->
+                <div id="screen-webview" class="dax-webview" style="display: none;">
+                  <div class="dax-progress-track" aria-hidden="true">
+                    <div id="webview-progress" class="dax-progress-bar"></div>
+                  </div>
+                  <div id="ptr-banner" class="dax-ptr-banner">
+                    <i data-lucide="rotate-cw" width="14" height="14" aria-hidden="true"></i>
+                    <span id="ptr-text">Solte para recarregar</span>
+                  </div>
+                  <div id="webview-scroll" class="dax-webview-scroll">
+                    <span id="wv-domain-tag" class="web-article-tag">example.com</span>
+                    <h3 id="wv-page-title" class="web-article-title">Página carregada em tela cheia</h3>
+                    <p id="wv-page-body" class="web-article-p"></p>
+
+                    <div class="web-action-list" id="wv-actions"></div>
+                  </div>
+                </div>
+
+                <!-- Screen C: Android Home Launcher -->
+                <div id="screen-launcher" class="android-launcher" style="display: none;">
+                  <div class="launcher-clock">
+                    <div class="launcher-time">22:06</div>
+                    <div class="launcher-date">Tela inicial do Android</div>
+                  </div>
+
+                  <div id="launcher-grid" class="launcher-grid"></div>
+
+                  <div class="dax-url-label" style="text-align: center;">
+                    Toque no ícone do daxviw ou em um atalho fixado
+                  </div>
+                </div>
+
+                <!-- Toast Notification inside phone -->
+                <div id="phone-toast" class="phone-toast" role="status" aria-live="polite"></div>
+
+                <!-- Overlay Sheet (Context menu, Edit, About, Android 8+ Pin, Share Sheet) -->
+                <div id="phone-overlay" class="phone-overlay" onclick="closeOverlayOnBackdrop(event)">
+                  <div id="phone-sheet" class="phone-sheet"></div>
+                </div>
+              </div>
+
+              <!-- Android Navigation Bar -->
+              <div class="phone-nav-bar">
+                <button type="button" class="phone-nav-btn" onclick="pressAndroidBack()"
+                  aria-label="Botão Voltar do Android">
+                  <i data-lucide="chevron-left" width="18" height="18" aria-hidden="true"></i>
+                  <span>Voltar</span>
+                </button>
+                <button type="button" class="phone-nav-btn" onclick="goToLauncher()"
+                  aria-label="Tela inicial do Android">
+                  <i data-lucide="circle" width="15" height="15" aria-hidden="true"></i>
+                  <span>Início</span>
+                </button>
+                <button type="button" class="phone-nav-btn" onclick="triggerPullToRefresh()"
+                  aria-label="Recarregar página">
+                  <i data-lucide="rotate-cw" width="15" height="15" aria-hidden="true"></i>
+                  <span>Recarregar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <span class="control-label">Dica: segure um atalho (toque longo) ou toque em “⋮” para editar, fixar ou
+            remover.</span>
+        </div>
+
+        <!-- Right Column: System Controls & Event Log -->
+        <div class="inspector-col">
+          <div class="tile">
+            <h3>Comportamento integrado ao Android</h3>
+            <p style="margin-bottom: var(--space-lg);">
+              O visualizador não tenta reinventar o sistema operacional: ele segue o tema do aparelho, respeita a versão
+              do Android ao fixar atalhos e entrega links especiais aos aplicativos certos.
+            </p>
+
+            <div class="controls-row">
+              <div class="control-group">
+                <span class="control-label">Tema do sistema (automático)</span>
+                <div class="segmented" role="group" aria-label="Tema do sistema">
+                  <button type="button" id="btn-theme-light" class="seg-btn active"
+                    onclick="setPhoneTheme('light')">Claro</button>
+                  <button type="button" id="btn-theme-dark" class="seg-btn"
+                    onclick="setPhoneTheme('dark')">Escuro</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <span class="control-label">Versão do Android (fixar atalho)</span>
+                <div class="segmented" role="group" aria-label="Versão do Android">
+                  <button type="button" id="btn-android-8" class="seg-btn active"
+                    onclick="setAndroidMode('8plus')">Android 8+</button>
+                  <button type="button" id="btn-android-5" class="seg-btn" onclick="setAndroidMode('5to7')">Android
+                    5–7</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="actions-row"
+              style="justify-content: flex-start; margin-top: var(--space-lg); gap: var(--space-md);">
+              <button type="button" class="btn-secondary" onclick="simulateShareIntent()">
+                <i data-lucide="share-2" width="16" height="16" aria-hidden="true"></i>
+                Simular “Compartilhar” → daxviw
+              </button>
+              <button type="button" class="btn-secondary" onclick="resetSimulatorData(this)">
+                Restaurar atalhos padrão
+              </button>
+            </div>
+          </div>
+
+          <div class="tile">
+            <h3>O que acontece por dentro agora</h3>
+            <p style="margin-bottom: var(--space-md);">
+              Cada interação no aparelho ao lado dispara exatamente o mecanismo previsto na arquitetura do aplicativo:
+            </p>
+            <div id="event-log" class="event-log"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Visual Comparison & Architecture Bento -->
+  <section class="band">
+    <div class="container">
+      <div class="headline-stack">
+        <div class="eyebrow">Arquitetura sem excessos</div>
+        <h2>Por que tirar barras e abas faz diferença</h2>
+        <p class="lede">
+          Em telas de celular, barras de endereço, guias abertas e menus ocupam espaço permanente e convidam à
+          dispersão. O daxviw reduz a interface do navegador a uma linha de progresso no topo.
+        </p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="tile reveal">
+          <h3>Navegador convencional</h3>
+          <p>Mantém barra de URL, contador de abas, botões de ação e barra de ferramentas visíveis durante toda a
+            leitura.</p>
+          <div class="viewport-diagram" aria-hidden="true">
+            <div class="vp-chrome">
+              <span>Endereço · Abas (14) · Menu</span>
+              <span>Barra superior</span>
+            </div>
+            <div class="vp-content muted">
+              <div class="pct">~78%</div>
+              <div class="desc">Área útil para o site</div>
+            </div>
+            <div class="vp-chrome">
+              <span>Voltar · Avançar · Compartilhar · Favoritos</span>
+              <span>Barra inferior</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tile reveal">
+          <h3>daxviw (WebView em tela cheia)</h3>
+          <p>Exibe apenas uma barra de progresso fina durante o carregamento. Todo o restante da tela pertence ao site
+            aberto.</p>
+          <div class="viewport-diagram" aria-hidden="true">
+            <div class="vp-progress"></div>
+            <div class="vp-content">
+              <div class="pct">100%</div>
+              <div class="desc">Só o conteúdo em WebView, com puxar para recarregar no topo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bento-grid" style="margin-top: var(--space-xl);">
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="bookmark" width="20" height="20"></i></div>
+          <h3>Atalhos sem banco de dados</h3>
+          <p>Os endereços salvos ficam em <span class="mono">SharedPreferences</span>. Cada item exibe o favicon do site
+            sobre fundo colorido ou a inicial do nome, salvo em arquivos internos do aparelho.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="move-down" width="20" height="20"></i></div>
+          <h3>Puxar para recarregar à mão</h3>
+          <p>Arraste para baixo quando a página estiver no topo para atualizar o conteúdo — implementado diretamente,
+            sem bibliotecas pesadas de terceiros.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="corner-up-left" width="20" height="20"></i></div>
+          <h3>Histórico antes de sair</h3>
+          <p>O botão Voltar do Android retrocede primeiro dentro do histórico do site aberto na WebView antes de fechar
+            ou retornar à tela inicial do app.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="external-link" width="20" height="20"></i></div>
+          <h3>Links externos e downloads</h3>
+          <p>Esquemas como <span class="mono">mailto:</span>, <span class="mono">tel:</span> e <span
+              class="mono">whatsapp:</span> abrem nos aplicativos correspondentes. Links de download são entregues ao
+            navegador padrão.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="layout-grid" width="20" height="20"></i></div>
+          <h3>Site como app na tela inicial</h3>
+          <p>Pelo toque longo em <strong>Criar atalho na tela inicial</strong>, o Android 8+ pede confirmação para
+            fixar; no Android 5–7 o launcher cria o ícone personalizado direto.</p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile-icon" aria-hidden="true"><i data-lucide="share-2" width="20" height="20"></i></div>
+          <h3>Recebe links de outros apps</h3>
+          <p>O daxviw aparece na folha de compartilhamento do sistema (“Compartilhar” → “daxviw”) para abrir qualquer
+            link recebido diretamente no visualizador.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Installation Guide & Technical Verification -->
+  <section id="instalacao" class="band alt">
+    <div class="container">
+      <div class="headline-stack">
+
+        <div class="eyebrow">Instalação e segurança</div>
+        <h2>Do arquivo APK à tela inicial em três passos</h2>
+        <p class="lede">
+          O pacote oficial da versão v1.3.1 (<span class="mono">Daxviw.apk</span>) possui assinatura de teste (“debug”)
+          adequada para uso pessoal e verificação pública no Repositório do GitHub.
+        </p>
+
+
+        <div style="margin-top: 35px;">
+          <button type="button" class="btn-primary" title="github.com/davidsonbpe/daxviw/releases"
+            onclick="javascript:window.open('https://github.com/davidsonbpe/daxviw/releases', target='_blank');"
+            style="font-size: 20px;text-transform: uppercase;">download</button>
+        </div>
+
+
+      </div>
+
+      <div class="steps-grid">
+        <div class="tile step-tile reveal">
+          <div>
+            <div class="step-num">1</div>
+            <h3>Copie o Daxviw.apk</h3>
+            <p>Envie o arquivo <span class="mono">Daxviw.apk</span> (~55 KB, release <span
+                class="mono">build-v1.3.1</span>) para o celular por download direto, cabo USB, e-mail ou mensagens.</p>
+          </div>
+          <button type="button" id="step-btn-1" class="step-check-btn" onclick="toggleInstallStep(1)">
+            <i data-lucide="check-circle-2" width="16" height="16" aria-hidden="true"></i>
+            <span>Marcar passo 1</span>
+          </button>
+        </div>
+
+        <div class="tile step-tile reveal">
+          <div>
+            <div class="step-num">2</div>
+            <h3>Autorize a instalação</h3>
+            <p>Abra o APK no aparelho. O Android solicitará autorização para instalar apps de “fontes desconhecidas” —
+              libere para o gerenciador de arquivos utilizado.</p>
+          </div>
+          <button type="button" id="step-btn-2" class="step-check-btn" onclick="toggleInstallStep(2)">
+            <i data-lucide="check-circle-2" width="16" height="16" aria-hidden="true"></i>
+            <span>Marcar passo 2</span>
+          </button>
+        </div>
+
+        <div class="tile step-tile reveal">
+          <div>
+            <div class="step-num">3</div>
+            <h3>Toque em Instalar</h3>
+            <p>Conclua tocando em <strong>Instalar</strong>. O aplicativo surgirá na tela inicial com o ícone do daxviw
+              — o “D” com globo e órbita.</p>
+          </div>
+          <button type="button" id="step-btn-3" class="step-check-btn" onclick="toggleInstallStep(3)">
+            <i data-lucide="check-circle-2" width="16" height="16" aria-hidden="true"></i>
+            <span>Marcar passo 3</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="tile spec-tile reveal">
+        <h3 style="margin-bottom: var(--space-md);">Ficha técnica e verificação de integridade</h3>
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Especificação</th>
+                <th>Detalhe verificado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sistema e versão</td>
+                <td>Android 5.0 (API 21) ou superior · Build atual <span class="mono">v1.3.1</span> (<span
+                    class="mono">Daxviw.apk</span>)</td>
+              </tr>
+              <tr>
+                <td>Análise VirusTotal (SHA-256)</td>
+                <td>
+                  <div class="hash-row">
+                    <code id="sha256-value"
+                      class="hash-code">645ed871e991da9888bf89fe62a79243db19c70a8da1a2c0be964a667851ab55</code>
+                    <button type="button" class="btn-secondary" onclick="copySha256()">Copiar hash</button>
+                    <span id="copy-status" class="copy-feedback" aria-live="polite"></span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Assinatura do APK</td>
+                <td>Chave de teste (“debug”) para uso pessoal. Para publicar na Play Store, gere sua própria chave e
+                  re-assine (consulte “Assinatura” na estrutura PRO).</td>
+              </tr>
+              <tr>
+                <td>Repositório e arquivos</td>
+                <td><span class="mono">https://github.com/davidsonbpe/daxviw.git</span></td>
+              </tr>
+              <!--<tr>
+                <td>Estrutura PRO para desenvolvedores</td>
+                <td>Ativa em <span class="mono">github.com/davserv/daxviw</span>.</td>
+              </tr>-->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container-narrow">
+      <p><strong>Fontes deste material</strong></p>
+      <p><strong class="mono">© Daxviw</strong> desenvolvedor <strong>davidsonbpe</strong> <a
+          href="https://github.com/davidsonbpe/daxviw" target="_blank" rel="noopener noreferrer"
+          style="color: #aaa;">GitHub</a>.</p>
+    </div>
+  </footer>
+
+  <api-shim></api-shim>
+
+  <script src="./d-framework/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/redek-dp/servdevanalytics@gh-pages/v1/app.id.js"></script>
+</body>
+
+</html>
